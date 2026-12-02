@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#09090b" />
+<title>Echoes of Earth · Lineup</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div class="brand">Echoes<span>of Earth ’26</span></div>
+    <div class="seg" id="views">
+      <button data-view="grid">Timetable</button>
+      <button data-view="list">List</button>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="seg days" id="days">
+      <button data-day="5">Fri 5</button>
+      <button data-day="6">Sat 6</button>
+    </div>
+    <div class="pills" id="filters">
+      <button data-f="all">All</button>
+      <button data-f="picks">Plan</button>
+      <button data-f="unrated">New</button>
+    </div>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<section class="extras" id="extras"></section>
+
+<div class="dock" id="dock" hidden>
+  <div id="embed"></div>
+  <div class="dock-btns">
+    <button id="nextBtn" aria-label="Next act">⏭</button>
+    <button id="closeBtn" aria-label="Close">✕</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+</body>
+</html>
